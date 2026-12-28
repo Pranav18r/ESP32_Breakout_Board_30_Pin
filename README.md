@@ -15,7 +15,7 @@ Render of the assembled board (KiCad GLB export rendered in Blender):
 
 | Top | Bottom |
 |:---:|:---:|
-| ![3D top view](images/pcb_3d_top.png) | ![3D bottom view](images/pcb_3d_bottom.png) |
+| ![3D top view](images/pcb_topview.png) | ![3D bottom view](images/pcb_bottomview.png) |
 
 ## Board at a glance
 
