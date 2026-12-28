@@ -1,0 +1,18 @@
+# KiCad lock files
+*.lck
+~*.kicad_pro.lck
+
+# KiCad local settings
+*.kicad_prl
+
+# PCB backups
+*.bak*
+*-backups/
+
+# KiCad cache
+fp-info-cache
+
+# OS junk
+.DS_Store
+Thumbs.db
+.history/
