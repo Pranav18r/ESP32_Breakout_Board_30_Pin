@@ -11,7 +11,7 @@ rail, and a selectable V rail.
 
 ### 3D views
 
-Render of the assembled board (KiCad GLB export rendered in Blender):
+Screenshots from KiCad's 3D Viewer:
 
 | Top | Bottom |
 |:---:|:---:|
